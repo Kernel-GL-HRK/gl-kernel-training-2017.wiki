@@ -11,3 +11,6 @@ Use Pull Requests (PRs) to share your solutions during our course.
   * subject line (started from [tags]);
   * descriptive body, separated by empty line;
   * [Signed-off-by line](https://stackoverflow.com/questions/1962094/what-is-the-sign-off-feature-in-git-for) (use `-s` option to git commit)
+* If new exercise, you provide solution for, is based on another exercise or third-party code,
+you should commit a clean copy first (don't forget to mention its origin in the commit message) and then commit patch with your changes for this exercise.
+* If original code requires cleaning up (e.g. to conform code standards or to remove unneeded functionality) - do it as separate commit (prior to providing your changes).
