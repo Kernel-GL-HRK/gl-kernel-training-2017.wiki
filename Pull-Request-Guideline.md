@@ -10,7 +10,7 @@
 * Create PRs from development branches in your forks to your personal branch in this repository.
 * Try to give descriptive title to PR.
 * Treat first message of PR discussion as PR description (you can edit it afterwards) and provide explanation of the work.
-* Use tag `[DRAFT]` in PR's topic to mark PR as not ready to review.
+* Apply appropriate [label](https://github.com/Kernel-GL-HRK/gl-kernel-training-2017/labels) to your PRs to reflect its readiness for review.
 * Use `@mentions` to ping others if you need some reaction.
 * PR updating:
   * In general a pull request is updated through overwriting the existing branch with changed or newly added commits.
